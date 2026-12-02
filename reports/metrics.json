@@ -1,0 +1,12 @@
+{
+  "task": "Retail Customer Segmentation using K-means",
+  "dataset_rows": 200,
+  "features_used": [
+    "annual_income_k",
+    "spending_score"
+  ],
+  "number_of_clusters": 5,
+  "silhouette_score": 0.5825,
+  "inertia": 43.2038,
+  "dataset_note": "Synthetic educational customer profiles; spending score is a purchase-behaviour proxy."
+}

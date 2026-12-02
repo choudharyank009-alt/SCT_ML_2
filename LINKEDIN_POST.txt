@@ -1,0 +1,17 @@
+Completed Task 02 of my Machine Learning Internship at SkillCraft Technology!
+
+For this task, I developed a Mall Customer Segmentation project using the K-means clustering algorithm. I used annual income and spending score to group similar customer profiles into five segments.
+
+What I worked on:
+• Prepared and explored customer profile data.
+• Scaled numerical features before applying K-means.
+• Compared different cluster counts using the elbow method and silhouette score.
+• Visualized customer groups and created a Streamlit interface to assign a new customer to a segment.
+
+This project improved my understanding of unsupervised learning, distance-based clustering and how data can help identify customer behaviour patterns.
+
+GitHub: [PASTE YOUR SCT_ML_2 REPOSITORY LINK HERE]
+
+#SkillCraftTechnology #MachineLearning #KMeans #CustomerSegmentation #Python #DataScience #Internship
+
+Note: The included customer profiles are synthetic educational data; spending score is used as a purchase-behaviour proxy.
